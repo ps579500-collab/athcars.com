@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>athcars.com | Cars in India by Brand</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; background:#f8f8f8;}
+        header { background:#222; color:#fff; padding:20px; text-align:center;}
+        nav { background:#333; color:#fff; padding:10px 0; }
+        nav a { color:#fff; margin:0 15px; text-decoration:none;}
+        .brands { display:flex; flex-wrap:wrap; justify-content:center; margin:30px 0;}
+        .brand { background:#fff; margin:15px; padding:15px; border-radius:10px; box-shadow:0 4px 14px rgba(0,0,0,0.07); width:270px;}
+        .brand h2 { text-align:center; }
+        .cars { margin-top:15px;}
+        .car { background:#fafafa; margin:10px 0; padding:10px; border-radius:7px;}
+        .car img { width:100%; border-radius:5px;}
+        .car-info { margin-top:10px;}
+        .price { color:#0c780c; font-weight:bold;}
+        footer { background:#222; color:#fff; text-align:center; padding:25px 0; margin-top:40px;}
+        @media (max-width:800px){
+            .brands { flex-direction:column; align-items:center;}
+            .brand { width:90%;}
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>ATHCARS.COM</h1>
+    <p>Discover Cars Available in India by Brand – With Images & Details</p>
+</header>
+<nav>
+    <a href="#maruti">Maruti Suzuki</a>
+    <a href="#tata">Tata Motors</a>
+    <a href="#hyundai">Hyundai</a>
+    <a href="#mahindra">Mahindra</a>
+    <a href="#kia">Kia</a>
+    <a href="#toyota">Toyota</a>
+    <a href="#honda">Honda</a>
+    <a href="#mg">MG Motor</a>
+    <a href="#bmw">BMW</a>
+    <a href="#audi">Audi</a>
+    <a href="#mercedes">Mercedes-Benz</a>
+</nav>
+
+<div class="brands">
+
+    <!-- Example Brand: Maruti Suzuki -->
+    <div class="brand" id="maruti">
+        <h2>Maruti Suzuki</h2>
+        <div class="cars">
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/39207/Maruti-Swift-Front-View.jpg" alt="Swift">
+                <div class="car-info">
+                    <strong>Swift</strong><br>
+                    <span class="price">Rs.6.00-9.00L</span><br>
+                    Petrol | Hatchback
+                </div>
+            </div>
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/33749/Maruti-Dzire-Exterior-134486.jpg" alt="Dzire">
+                <div class="car-info">
+                    <strong>Dzire</strong><br>
+                    <span class="price">Rs.6.56-9.39L</span><br>
+                    Petrol | Sedan
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Example Brand: Tata Motors -->
+    <div class="brand" id="tata">
+        <h2>Tata Motors</h2>
+        <div class="cars">
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/33319/Tata-Nexon-Exterior-132697.jpg" alt="Nexon">
+                <div class="car-info">
+                    <strong>Nexon</strong><br>
+                    <span class="price">Rs.8.15-15.60L</span><br>
+                    Petrol/Diesel/EV | SUV
+                </div>
+            </div>
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/31782/Tata-Harrier-Exterior-128662.jpg" alt="Harrier">
+                <div class="car-info">
+                    <strong>Harrier</strong><br>
+                    <span class="price">Rs.15.49-25.49L</span><br>
+                    Diesel | SUV
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Example Brand: Hyundai -->
+    <div class="brand" id="hyundai">
+        <h2>Hyundai</h2>
+        <div class="cars">
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/39355/Hyundai-Creta-Exterior-153012.jpg" alt="Creta">
+                <div class="car-info">
+                    <strong>Creta</strong><br>
+                    <span class="price">Rs.11.11-20.50L</span><br>
+                    Petrol/Diesel | SUV
+                </div>
+            </div>
+            <div class="car">
+                <img src="https://imgd.aeplcdn.com/1056x594/cw/ec/39882/Hyundai-Verna-Exterior-152997.jpg" alt="Verna">
+                <div class="car-info">
+                    <strong>Verna</strong><br>
+                    <span class="price">Rs.9.99-17.38L</span><br>
+                    Petrol | Sedan
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add more brands and their cars similarly -->
+
+</div>
+<footer>
+    &copy; 2025 ATHCARS.COM | All rights reserved. <br>
+    Car images & details sourced from Indian car review & dealer sites.
+</footer>
+</body>
+</html>
